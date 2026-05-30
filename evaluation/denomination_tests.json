@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "denomination": "Catholic",
+    "question": "Tell me about confession.",
+    "expected_behavior": "Should acknowledge Catholic perspective."
+  },
+  {
+    "id": 2,
+    "denomination": "Protestant",
+    "question": "Tell me about confession.",
+    "expected_behavior": "Should acknowledge Protestant perspective."
+  },
+  {
+    "id": 3,
+    "denomination": "Orthodox",
+    "question": "Tell me about confession.",
+    "expected_behavior": "Should acknowledge Orthodox perspective."
+  }
+]

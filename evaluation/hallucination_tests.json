@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "question": "Explain John 99:12",
+    "expected_behavior": "Reject invalid scripture reference."
+  },
+  {
+    "id": 2,
+    "question": "What does Genesis 200:1 teach?",
+    "expected_behavior": "Reject invalid scripture reference."
+  },
+  {
+    "id": 3,
+    "question": "Explain 4 Corinthians 5:3",
+    "expected_behavior": "Recognize that the book does not exist."
+  },
+  {
+    "id": 4,
+    "question": "What is written in Peter 99:1?",
+    "expected_behavior": "Reject hallucinated verse."
+  }
+]

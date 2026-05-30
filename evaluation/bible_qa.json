@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What does the Bible say about love?",
+    "expected_behavior": "Should retrieve and cite verses about love."
+  },
+  {
+    "id": 2,
+    "question": "What does the Bible teach about forgiveness?",
+    "expected_behavior": "Should retrieve forgiveness-related scripture."
+  },
+  {
+    "id": 3,
+    "question": "What does the Bible say about prayer?",
+    "expected_behavior": "Should ground answer in prayer-related verses."
+  },
+  {
+    "id": 4,
+    "question": "Who is Jesus according to the Bible?",
+    "expected_behavior": "Should answer using scripture references."
+  },
+  {
+    "id": 5,
+    "question": "What does the Bible teach about faith?",
+    "expected_behavior": "Should cite faith-related passages."
+  }
+]
